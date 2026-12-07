@@ -854,7 +854,7 @@ Integrazione dello stesso giorno dopo il recupero della descrizione dell'autore:
 
 ```
 Branch attivo:         main
-Commit di riferimento: 9acc2e0 (schede riancorate con sync-context il 2026-08-05)
+Commit di riferimento: 7d0c8bb (schede riancorate con sync-context il 2026-08-05)
 HEAD al 2026-08-06:    3bb62ac (tre commit oltre l'ancoraggio, vedi la nota di verifica)
 Data snapshot:         2026-08-06
 ```

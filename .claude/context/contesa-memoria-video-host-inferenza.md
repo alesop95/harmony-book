@@ -4,7 +4,7 @@ covers-paths: []
 related-paths:
   - tools/isolated-ollama-host.py
   - tools/local-reading.py
-last-verified-commit: 9480ad1
+last-verified-commit: 23e85c6
 verification-scope: segnalazione esterna, nessuna verifica del codice o dell'host
 ---
 

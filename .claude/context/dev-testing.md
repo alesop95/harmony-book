@@ -1,9 +1,9 @@
 ---
-generated-from-commit: 017b02a
+generated-from-commit: a1184b8
 generated-from-branch: main
 generated-date: 2026-06-15
 covers-paths: []
-last-verified-commit: 017b02a
+last-verified-commit: a1184b8
 ---
 
 # Test di sviluppo

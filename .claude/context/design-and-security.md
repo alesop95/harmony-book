@@ -1,10 +1,10 @@
 ---
-generated-from-commit: 017b02a
+generated-from-commit: a1184b8
 generated-from-branch: main
 generated-date: 2026-06-15
 covers-paths:
   - .claude/context/diagrams/**
-last-verified-commit: 9acc2e0
+last-verified-commit: 7d0c8bb
 ---
 
 # Design e sicurezza applicativa
