@@ -11,8 +11,8 @@
   },
   "tools/latest-screenshot.ps1": {
     "testa": "f397879dea6593a215104018f9e546c0e0ff922e",
-    "il": "2026-11-04",
-    "locale_sha256_lf": "b96726b42b660882a61bf1990ee3909f24d964b6a946a64a46f7539f8759e481"
+    "il": "2026-12-22",
+    "locale_sha256_lf": "bbe0860f179cefd19339e61f798f3a91f26181f3c6ef8445129ae769628cc1ac"
   },
   "tools/render-bib-registry.py": {
     "testa": "dc4cfe7f4a9c568d3fdc1b4b7d3182d6a74c80a0",
